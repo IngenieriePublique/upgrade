@@ -1,0 +1,203 @@
+{
+ "version": 1,
+ "date": "2026-12-03",
+ "genere": "2026-12-03T03:48Z",
+ "plafond": 13,
+ "items": [
+  {
+   "id": "956087a75a",
+   "rubrique": "france",
+   "titre": "Budget 2027 : Sébastien Lecornu prêt à dégainer le 49.3, au risque de la censure",
+   "lien": "https://www.liberation.fr/politique/budget-2027-sebastien-lecornu-pret-a-degainer-le-493-au-risque-de-la-censure-20261202_YONN3KQB2JDVPDHWU6MXXABROA/",
+   "source": "Libération",
+   "date": "2026-12-02T17:52Z",
+   "chapo": "Le Premier ministre, qui insiste sur la nécessité d’adopter le projet de loi de finances «avant Noël», a demandé, ce mercredi 2 décembre en Conseil des ministres, l’autorisation de recourir…",
+   "theme": "institutions",
+   "question": "Quelle différence cela fait-il dans la vie d'un agent public ou d'un usager ?",
+   "score": 7.69,
+   "payant": true,
+   "reprises": 4
+  },
+  {
+   "id": "643fb6d96b",
+   "rubrique": "france",
+   "titre": "Haute fonction publique : le bilan encore mitigé de la réforme de l’ENA voulue par Emmanuel Macron",
+   "lien": "https://www.lemonde.fr/politique/article/2026/12/02/haute-fonction-publique-le-bilan-encore-mitige-de-la-reforme-de-l-ena-voulue-par-emmanuel-macron_6817600_823448.html",
+   "source": "Le Monde",
+   "date": "2026-12-02T18:54Z",
+   "chapo": "L’objectif de « diversification sociale, géographique et académique » de l’Institut national du service public, sur lequel insistait le premier ministre Sébastien Lecornu en mai, « n’est que…",
+   "theme": "evaluation",
+   "question": "Que mesure-t-on exactement, et que ne mesure-t-on pas ?",
+   "score": 6.61,
+   "payant": true
+  },
+  {
+   "id": "c66dba2ef4",
+   "rubrique": "france",
+   "titre": "Hausse de la taxe foncière à Lille : « Augmenter les impôts sans annoncer un seul euro d’économie, c’est la facilité »",
+   "lien": "https://www.mediacites.fr/breve/lille/2026/12/02/hausse-de-la-taxe-fonciere-a-lille-augmenter-les-impots-sans-annoncer-un-seul-euro-deconomie-cest-la-facilite/",
+   "source": "Mediacités",
+   "date": "2026-12-02T14:03Z",
+   "chapo": "Annoncée le 30 novembre lors d’une conférence de presse puis défendue par le maire Arnaud Deslandes dans une vidéo publiée sur les réseaux sociaux, l’augmentation de la taxe foncière en 2027 à Lille…",
+   "theme": "finances",
+   "question": "Quel est l'ordre de grandeur, rapporté au budget de l'État ou d'une collectivité ?",
+   "score": 5.91,
+   "payant": true
+  },
+  {
+   "id": "50d2d473bc",
+   "rubrique": "france",
+   "titre": "Les députés rejettent à nouveau le projet de budget de la Sécurité sociale en commission",
+   "lien": "https://www.franceinfo.fr/economie/budget/les-deputes-rejettent-a-nouveau-le-projet-de-budget-de-la-securite-sociale-en-commission_8311707.html",
+   "source": "franceinfo",
+   "date": "2026-12-02T20:37Z",
+   "chapo": "Le texte doit être examiné en nouvelle lecture à partir de mardi en séance à l'Assemblée nationale.",
+   "theme": "finances",
+   "question": "Quel indicateur permettrait de dire dans deux ans si cela a marché ?",
+   "score": 5.35,
+   "reprises": 2
+  },
+  {
+   "id": "3562efb982",
+   "rubrique": "france",
+   "titre": "Une mission d'information parlementaire propose d'interdire les publicités pour les aliments ultra-transformés durant la journée",
+   "lien": "https://www.franceinfo.fr/sante/alimentation/une-mission-d-information-parlementaire-propose-d-interdire-les-publicites-pour-les-aliments-ultra-transformes-durant-la-journee_8311683.html",
+   "source": "franceinfo",
+   "date": "2026-12-02T20:06Z",
+   "chapo": "Nuisibles pour la santé comme pour l'environnement, les aliments ultra-transformés sont ciblés par un rapport parlementaire.",
+   "theme": "evaluation",
+   "question": "Que mesure-t-on exactement, et que ne mesure-t-on pas ?",
+   "score": 5.04
+  },
+  {
+   "id": "6454e731b1",
+   "rubrique": "monde",
+   "titre": "En Espagne, Pedro Sanchez rattrapé par une enquête visant le Parti socialiste",
+   "lien": "https://www.lemonde.fr/international/article/2026/12/03/en-espagne-pedro-sanchez-rattrape-par-une-enquete-visant-le-parti-socialiste_6817672_3210.html",
+   "source": "Le Monde",
+   "date": "2026-12-02T23:19Z",
+   "chapo": "Dans un rapport rendu public mercredi, la garde civile espagnole pointe le rôle du premier ministre sortant dans une présumée officine interférant dans les dossiers judiciaires concernant ses…",
+   "theme": "evaluation",
+   "question": "Quelle serait la situation sans la politique évaluée (le contrefactuel) ?",
+   "score": 5.41,
+   "payant": true,
+   "reprises": 2
+  },
+  {
+   "id": "8b2704eed3",
+   "rubrique": "monde",
+   "titre": "L'ex-général syrien Bassam al-Hassan, soupçonné de complicité de crimes contre l'humanité et de guerre, est arrivé en France et a été placé en rétention",
+   "lien": "https://www.franceinfo.fr/monde/revolte-en-syrie/l-ex-general-syrien-bassam-al-hassan-soupconne-de-complicite-de-crimes-contre-l-humanite-et-de-guerre-est-arrive-en-france-et-a-ete-place-en-retention_8311794.html",
+   "source": "franceinfo",
+   "date": "2026-12-02T22:56Z",
+   "chapo": "Cet ancien conseiller de l'ex-président syrien Bachar Al-Assad est suspecté d'avoir joué un rôle dans les attaques chimiques contre la population syrienne en 2013.",
+   "theme": "international",
+   "question": "Qu'est-ce que cela change concrètement pour la France ou pour l'Union européenne ?",
+   "score": 5.2,
+   "reprises": 4
+  },
+  {
+   "id": "714c4622f9",
+   "rubrique": "monde",
+   "titre": "Les flux migratoires dans les pays de l'Union européenne",
+   "lien": "https://www.touteleurope.eu/societe/les-migrations-en-europe/",
+   "source": "Toute l'Europe",
+   "date": "2026-12-02T17:16Z",
+   "chapo": "En 2024, selon les derniers chiffres publiés par Eurostat, près de 4,2 millions de personnes venant de pays non-membres de l'UE ont immigré dans l'un des 27 États membres de l'Union européenne, soit…",
+   "theme": "international",
+   "question": "Qu'est-ce que cela change concrètement pour la France ou pour l'Union européenne ?",
+   "score": 4.98
+  },
+  {
+   "id": "f56a1cb240",
+   "rubrique": "monde",
+   "titre": "Sécurité : la France est-elle vraiment le pays qui enregistre le plus d'homicides dans l'UE ?",
+   "lien": "https://www.touteleurope.eu/societe/securite-la-france-est-elle-vraiment-le-pays-qui-enregistre-le-plus-d-homicides-dans-l-ue/",
+   "source": "Toute l'Europe",
+   "date": "2026-12-02T14:22Z",
+   "chapo": "En 2024, 3 953 homicides volontaires ont été recensés dans l'Union européenne selon Eurostat, soit 1,4 % de plus qu'en 2023.",
+   "theme": "international",
+   "question": "Quel précédent historique éclaire cette situation, et où s'en distingue-t-elle ?",
+   "score": 4.92
+  },
+  {
+   "id": "0ee47c4aa3",
+   "rubrique": "monde",
+   "titre": "Ukraine : au moins huit morts dans des frappes russes sur Kiev et sa région",
+   "lien": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/ukraine-au-moins-huit-morts-dans-des-frappes-russes-sur-kiev-et-sa-region_8311692.html",
+   "source": "franceinfo",
+   "date": "2026-12-02T20:03Z",
+   "chapo": "Des frappes russes ont touché Kiev ce mercredi 2 décembre, près de l’Opéra nationale de la ville.",
+   "theme": "territoires",
+   "question": "Quel niveau (commune, intercommunalité, département, région, État) est compétent, et lequel finance ?",
+   "score": 4.74,
+   "reprises": 2
+  },
+  {
+   "id": "fc0436b542",
+   "rubrique": "action_publique",
+   "titre": "Budget 2027 : le Sénat divise par \"plus de deux\" l’effort demandé aux collectivités",
+   "lien": "https://www.banquedesterritoires.fr/budget-2027-le-senat-divise-par-plus-de-deux-leffort-demande-aux-collectivites",
+   "source": "Banque des Territoires (Localtis)",
+   "date": "2026-11-30T16:06Z",
+   "chapo": "Après une dizaine de jours de discussions dans l'hémicycle, le Sénat a adopté le 29 novembre le volet \"recettes\" du projet de loi de finances pour 2027, après l'avoir modifié, notamment en ramenant à…",
+   "theme": "institutions",
+   "question": "Quelle différence cela fait-il dans la vie d'un agent public ou d'un usager ?",
+   "score": 7.14
+  },
+  {
+   "id": "324393ae07",
+   "rubrique": "action_publique",
+   "titre": "Fiscalité locale : la taxe foncière progressera de plus de 3% en 2027",
+   "lien": "https://www.banquedesterritoires.fr/fiscalite-locale-la-taxe-fonciere-progressera-de-plus-de-3-en-2027",
+   "source": "Banque des Territoires (Localtis)",
+   "date": "2026-12-01T14:51Z",
+   "chapo": "Les valeurs locatives, qui servent au calcul de plusieurs impôts locaux, dont la taxe sur le foncier bâti, seront revalorisées automatiquement de 3,2% l'an prochain, selon l'Insee.",
+   "theme": "finances",
+   "question": "Quel est l'ordre de grandeur, rapporté au budget de l'État ou d'une collectivité ?",
+   "score": 6.98
+  },
+  {
+   "id": "7354f35ed4",
+   "rubrique": "action_publique",
+   "titre": "Mieux comprendre les usagers éloignés des services publics",
+   "lien": "https://www.modernisation.gouv.fr/actualites/mieux-comprendre-les-usagers-eloignes-des-services-publics",
+   "source": "Transformation publique (DITP)",
+   "date": "2026-11-30T08:00Z",
+   "chapo": "Prix de la transformation publique : valoriser et capitaliser sur les projets innovants issus des territoires virginie.bodin mar 01/12/2026 - 12:21 La DITP met en lumière les initiatives locales qui…",
+   "theme": "defaut",
+   "question": "Quelle est la question de fond derrière ce titre ?",
+   "score": 5.8
+  }
+ ],
+ "dossier": {
+  "id": "1c9fee30f7",
+  "rubrique": "action_publique",
+  "titre": "Budget 2027 : Direction de l'action du Gouvernement : Coordination du travail gouvernemental - avis n° 158 tome VIII",
+  "lien": "https://www.senat.fr/rap/a26-158-8/a26-158-8.html",
+  "source": "Sénat",
+  "date": "2026-11-30T10:30Z",
+  "chapo": "Avis n° 158 tome VIII de MM. Olivier CADIC et Frédéric BUVAL, fait au nom de la commission des affaires étrangères, de la défense et des forces armées, sur le projet de loi de finances pour 2027…",
+  "theme": "institutions",
+  "question": "Quel est l'argument de ceux qui s'y opposent, formulé honnêtement ?",
+  "score": 7.19,
+  "reprises": 2,
+  "semaine": "2026-W49"
+ },
+ "truc": {
+  "type": "fait",
+  "titre": "1971 : début de la troisième guerre indo-pakistanaise, conséquence de la guerre de libération du Bangladesh au Pakistan oriental.",
+  "extrait": "La troisième guerre indo-pakistanaise eut lieu en décembre 1971, dans le cadre de la guerre de libération du Bangladesh, qui aboutit à l'indépendance du Pakistan oriental sous le nom de Bangladesh.",
+  "lien": "https://fr.wikipedia.org/wiki/Troisi%C3%A8me_guerre_indo-pakistanaise",
+  "source": "Wikipédia",
+  "licence": "CC BY-SA 4.0"
+ },
+ "sources": {
+  "ok": 35,
+  "total": 36,
+  "echecs": [
+   "actu-juridique"
+  ]
+ },
+ "licences": "Titres, liens et chapôs : sources citées, usage de signalement. Truc du jour : Wikipédia, CC BY-SA 4.0."
+}
