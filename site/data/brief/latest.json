@@ -1,48 +1,34 @@
 {
  "version": 1,
- "date": "2026-12-11",
- "genere": "2026-12-11T20:53Z",
+ "date": "2026-12-12",
+ "genere": "2026-12-12T19:39Z",
  "plafond": 13,
  "items": [
   {
-   "id": "fe85621387",
+   "id": "a7fd13e326",
    "rubrique": "france",
-   "titre": "Budget de l'Etat : \"La perspective d'une crise financière est, à cette heure, écartée\", se satisfait Sébastien Lecornu, que le RN ne compte pas censurer",
-   "lien": "https://www.franceinfo.fr/politique/direct-budget-les-deux-motions-de-censure-contre-le-gouvernement-lecornu-examinees-a-9-heures-a-l-assemblee-nationale_8324550.html",
-   "source": "franceinfo",
-   "date": "2026-12-11T18:10Z",
-   "chapo": "Le Premier ministre a engagé vendredi après-midi la responsabilité de son gouvernement via le 49.3 sur la partie \"recettes\" du projet de loi de finances.",
-   "theme": "institutions",
-   "question": "Où en est le texte dans la procédure, et qui peut encore le bloquer ?",
-   "score": 7.44,
+   "titre": "Budget de la « Sécu » : Sébastien Lecornu enclenche le 49.3 sur la partie recettes et vise un déficit à 13,7 milliards d’euros en 2027",
+   "lien": "https://www.lemonde.fr/politique/article/2026/12/12/budget-de-la-secu-sebastien-lecornu-enclenche-le-49-3-sur-la-partie-recettes-et-vise-un-deficit-a-13-7-milliards-d-euros-en-2027_6821148_823448.html",
+   "source": "Le Monde",
+   "date": "2026-12-12T09:01Z",
+   "chapo": "Le premier ministre a rétabli la contribution sur les complémentaires d’assurance-maladie et l’exonération des primes de partage de la valeur de l’impôt sur le revenu, de la contribution sociale…",
+   "theme": "finances",
+   "question": "Quel est l'ordre de grandeur, rapporté au budget de l'État ou d'une collectivité ?",
+   "score": 7.28,
+   "payant": true,
    "reprises": 2
   },
   {
-   "id": "61f79ff11a",
+   "id": "25963a56e9",
    "rubrique": "france",
-   "titre": "Le gouvernement envisage 700 millions d'euros supplémentaires de surtaxe sur les grandes entreprises pour tenir le déficit dans le budget de l'Etat",
-   "lien": "https://www.franceinfo.fr/economie/budget/le-gouvernement-envisage-700-millions-d-euros-supplementaires-de-surtaxe-sur-les-grandes-entreprises-pour-tenir-le-deficit-dans-le-budget-de-l-etat_8325195.html",
+   "titre": "Pour le budget de la Sécu, \"le gouvernement fait le choix de ponctionner le pouvoir d'achat des Français\", regrette le président de la Mutualité française",
+   "lien": "https://www.franceinfo.fr/economie/budget/pour-le-budget-de-la-secu-le-gouvernement-fait-le-choix-de-ponctionner-le-pouvoir-d-achat-des-francais-regrette-le-president-de-la-mutualite-francaise_8110718.html",
    "source": "franceinfo",
-   "date": "2026-12-11T12:13Z",
-   "chapo": "Sébastien Lecornu s'est engagé à tenir l'objectif d'un déficit fixé à 5% en 2027.",
-   "theme": "finances",
-   "question": "Si on économisait ici, qui en subirait les effets en premier ?",
-   "score": 7.42,
-   "reprises": 4
-  },
-  {
-   "id": "a718571715",
-   "rubrique": "france",
-   "titre": "Le maire de Saint-Denis, Bally Bagayoko, entendu dans l’enquête du Parquet national financier sur son emploi à la RATP",
-   "lien": "https://www.lemonde.fr/politique/article/2026/12/11/le-maire-de-saint-denis-bally-bagayoko-entendu-dans-l-enquete-du-parquet-national-financier-sur-son-emploi-a-la-ratp_6820766_823448.html",
-   "source": "Le Monde",
-   "date": "2026-12-11T18:39Z",
-   "chapo": "Plusieurs élus franciliens pourraient également être concernés par l’enquête sur des soupçons d’emplois fictifs à la RATP, selon une source proche du dossier.",
-   "theme": "territoires",
-   "question": "Quelle réforme de la décentralisation (1982, 2003, MAPTAM, NOTRe, 3DS) est derrière ce sujet ?",
-   "score": 7.25,
-   "payant": true,
-   "reprises": 4
+   "date": "2026-12-12T08:30Z",
+   "chapo": "Eric Chenut se dit \"extrêmement en colère\" à propos de la surtaxe sur les complémentaires santé, prévue dans le projet de loi de financement de la Sécurité sociale pour 2027.",
+   "theme": "institutions",
+   "question": "Cette décision relève-t-elle de la loi, du règlement ou du juge ?",
+   "score": 6.27
   },
   {
    "id": "d411a82fbb",
@@ -54,20 +40,32 @@
    "chapo": "La plus haute juridiction administrative a examiné, vendredi 11 décembre, des recours déposés par l’UNSA-Fonction publique contre une réforme actée en 2025 par le gouvernement de François Bayrou.",
    "theme": "institutions",
    "question": "Quelle différence cela fait-il dans la vie d'un agent public ou d'un usager ?",
-   "score": 6.45,
+   "score": 5.98,
    "payant": true
   },
   {
-   "id": "ed78d684ae",
+   "id": "639321e5a2",
    "rubrique": "france",
-   "titre": "Revendiquant des victoires sur le budget, le RN assure qu’il ne votera pas la censure du gouvernement",
-   "lien": "https://www.liberation.fr/politique/budget-satisfait-de-ses-victoires-le-rn-na-desormais-pas-de-raison-de-censurer-le-gouvernement-lecornu-20261211_RL2VZZWFGNG75IRN4ZX4BSFABA/",
-   "source": "Libération",
-   "date": "2026-12-11T17:14Z",
-   "chapo": "Sébastien Lecornu a activé, ce vendredi 11 décembre, le 49.3 sur la partie «recettes» du projet de loi de finances, qui maintient l’élagage de l’abattement fiscal des retraités.",
+   "titre": "Les pilotes d'Air France lèvent leur préavis de grève de Noël après l'abandon de la fiscalisation des indemnités de fin de carrière",
+   "lien": "https://www.franceinfo.fr/france/14-juillet/les-pilotes-d-air-france-levent-leur-preavis-de-greve-de-noel-apres-l-abandon-de-la-fiscalisation-des-indemnites-de-fin-de-carriere_8326998.html",
+   "source": "franceinfo",
+   "date": "2026-12-12T18:47Z",
+   "chapo": "Le texte budgétaire adopté vendredi par l'Assemblée nationale \"prévoit de maintenir le régime d'impôt sur le revenu antérieur à la loi de finances 2027 pour les indemnités de rupture\", s'est félicité…",
    "theme": "finances",
-   "question": "Qui paie, et qui décide de la dépense : est-ce le même acteur ?",
-   "score": 5.42,
+   "question": "Quel est l'ordre de grandeur, rapporté au budget de l'État ou d'une collectivité ?",
+   "score": 5.48
+  },
+  {
+   "id": "88849fd80a",
+   "rubrique": "france",
+   "titre": "Loi logement : le droit de chacun à vivre dignement, quelle que soit son adresse",
+   "lien": "https://www.liberation.fr/idees-et-debats/tribunes/loi-logement-le-droit-de-chacun-a-vivre-dignement-quelle-que-soit-son-adresse-20261212_FTVYQUH6JNBRVDKEVMZ7NPJ6AM/",
+   "source": "Libération",
+   "date": "2026-12-12T14:06Z",
+   "chapo": "Après l’échec des sénateurs et députés à s’accorder sur un texte commun le 3 décembre dernier, le projet de loi sur le logement sera à nouveau examiné à l’Assemblée nationale mardi 15 décembre.",
+   "theme": "institutions",
+   "question": "Cette décision relève-t-elle de la loi, du règlement ou du juge ?",
+   "score": 4.68,
    "payant": true
   },
   {
@@ -80,58 +78,61 @@
    "chapo": "Sébastien Lecornu et son gouvernement usent de leur meilleure arme.",
    "theme": "institutions",
    "question": "Quel est l'argument de ceux qui s'y opposent, formulé honnêtement ?",
-   "score": 9.5,
-   "reprises": 4
+   "score": 7.63,
+   "reprises": 2
   },
   {
-   "id": "d943b4386e",
+   "id": "332bca5575",
    "rubrique": "monde",
-   "titre": "Israël : quels changements avec Gadi Eisenkot ?",
-   "lien": "https://www.france24.com/fr/%C3%A9missions/le-monde-dans-tous-ses-%C3%A9tats/20261211-isra%C3%ABl-quels-changements-avec-gadi-eisenkot",
-   "source": "France 24",
-   "date": "2026-12-11T17:31Z",
-   "chapo": "Gadi Eisenkot est le nouveau Premier ministre d'Israël. Pour succéder à Benjamin Netanyahu, il est parvenu à réunir une coalition très large, allant de la gauche et des partis arabes jusqu'aux…",
-   "theme": "institutions",
-   "question": "Quel est l'argument de ceux qui s'y opposent, formulé honnêtement ?",
-   "score": 5.83,
+   "titre": "En Belgique, le roi Philippe a accepté la démission du Premier ministre Bart De Wever, après l'échec de discussions budgétaires, plongeant le pays dans la crise",
+   "lien": "https://www.franceinfo.fr/monde/europe/belgique/en-belgique-le-roi-philippe-a-accepte-la-demission-du-premier-ministre-bart-de-wever-apres-l-echec-de-discussions-budgetaires-plongeant-le-pays-dans-la-crise_8326737.html",
+   "source": "franceinfo",
+   "date": "2026-12-12T18:54Z",
+   "chapo": "Le conservateur flamand avait déjà tenté de démissionner début novembre, face à l'impossibilité de trouver un accord sur le budget avec les cinq partis de sa coalition.",
+   "theme": "finances",
+   "question": "Si on économisait ici, qui en subirait les effets en premier ?",
+   "score": 6.88,
    "reprises": 6
   },
   {
-   "id": "8d6d3f1ab4",
+   "id": "281e2eae3d",
    "rubrique": "monde",
-   "titre": "Climat : comment fonctionne la \"taxe carbone\" aux frontières de l'Union européenne ?",
-   "lien": "https://www.touteleurope.eu/environnement/climat-comment-fonctionne-la-taxe-carbone-aux-frontieres-de-l-union-europeenne/",
-   "source": "Toute l'Europe",
-   "date": "2026-12-11T16:56Z",
-   "chapo": "La \"taxe carbone\" aux frontières de l'Union européenne est désormais entrée en vigueur.",
-   "theme": "ecologie",
-   "question": "Quel chiffre faut-il connaître pour en parler sans se tromper ?",
-   "score": 5.12
+   "titre": "Plusieurs morts et plus de 1 000 blessés après l'explosion d'une usine en Serbie",
+   "lien": "https://www.franceinfo.fr/replay-jt/france-2/13-heures/plusieurs-morts-et-plus-de-1-000-blesses-apres-l-explosion-d-une-usine-en-serbie_8326632.html",
+   "source": "franceinfo",
+   "date": "2026-12-12T15:26Z",
+   "chapo": "Le choc et la panique se sont emparés de la région de Belgrade, en Serbie, samedi 12 décembre. Plusieurs puissantes explosions ont eu lieu dans une usine de fabrication d’explosifs.",
+   "theme": "territoires",
+   "question": "Cela change-t-il quelque chose entre une métropole et un territoire rural ?",
+   "score": 6.21,
+   "reprises": 5
   },
   {
-   "id": "fddd116277",
+   "id": "4299d29a82",
    "rubrique": "monde",
-   "titre": "Lecornu survit à deux motions de censure grâce à “la bouée de sauvetage” tendue par le RN",
-   "lien": "https://www.courrierinternational.com/article/vu-de-l-etranger-lecornu-survit-a-deux-motions-de-censure-grace-a-la-bouee-de-sauvetage-tendue-par-le-rn_294914",
-   "source": "Courrier international",
-   "date": "2026-12-11T17:19Z",
-   "chapo": "Le Premier ministre avait engagé la responsabilité de son gouvernement en recourant à l’article 49.3 de la Constitution sur le budget de la Sécurité sociale.",
-   "theme": "institutions",
-   "question": "Quel est l'argument de ceux qui s'y opposent, formulé honnêtement ?",
-   "score": 4.73,
-   "payant": true
-  },
-  {
-   "id": "41486d22aa",
-   "rubrique": "monde",
-   "titre": "Crise du logement : une bombe sociale prête à exploser ?",
-   "lien": "https://www.france24.com/fr/%C3%A9missions/la-semaine-de-l-%C3%A9co/20261211-crise-du-logement-une-bombe-sociale-pr%C3%AAte-%C3%A0-exploser",
+   "titre": "Catalogne : Carles Puigdemont au Parlement catalan",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261212-catalogne-carles-puigdemont-au-parlement-catalan",
    "source": "France 24",
-   "date": "2026-12-11T17:57Z",
-   "chapo": "La crise du logement en Espagne a fortement contribué à la chute du gouvernement de Pedro Sanchez.",
+   "date": "2026-12-12T13:16Z",
+   "chapo": "Le dirigeant indépendantiste catalan Carles Puigdemont est rentré samedi en Espagne, neuf ans après son départ précipité à la suite de la tentative avortée de sécession de la Catalogne et à quelques…",
+   "theme": "institutions",
+   "question": "Où en est le texte dans la procédure, et qui peut encore le bloquer ?",
+   "score": 5.47,
+   "reprises": 4
+  },
+  {
+   "id": "a5408e93ea",
+   "rubrique": "monde",
+   "titre": "Au Yémen, 55 morts dans le bombardement d’une prison, selon les houthistes",
+   "lien": "https://www.lemonde.fr/international/article/2026/12/12/au-yemen-55-morts-dans-le-bombardement-d-une-prison-selon-les-houthistes_6821162_3210.html",
+   "source": "Le Monde",
+   "date": "2026-12-12T12:39Z",
+   "chapo": "Le ministère de la santé du mouvement pro-iranien avait fait état de 41 morts, vendredi.",
    "theme": "social",
    "question": "Qui sont les personnes concernées, et combien sont-elles ?",
-   "score": 4.44
+   "score": 4.75,
+   "payant": true,
+   "reprises": 2
   },
   {
    "id": "f1882750a8",
@@ -143,7 +144,7 @@
    "chapo": "Après l'échec de la tentative des députés et sénateurs pour établir un texte commun, le projet de loi de finances (PLF) pour 2027 retourne ce 11 décembre à l'Assemblée nationale.",
    "theme": "institutions",
    "question": "Quelle différence cela fait-il dans la vie d'un agent public ou d'un usager ?",
-   "score": 7.62
+   "score": 7.49
   },
   {
    "id": "7e0de8eb48",
@@ -155,7 +156,7 @@
    "chapo": "Le nombre de distributeurs automatiques de billets (DAB) a diminué de 12 % en France entre 2022 et 2025, et 19 000 communes ne disposent plus d’aucun point de retrait.",
    "theme": "territoires",
    "question": "Quel niveau (commune, intercommunalité, département, région, État) est compétent, et lequel finance ?",
-   "score": 7.38,
+   "score": 7.24,
    "payant": true
   },
   {
@@ -168,7 +169,7 @@
    "chapo": "Alors que les négociations sur le futur contrat de présence postale territoriale sont en cours, des sénateurs alertent sur le sous-financement de la mission d'aménagement du territoire de La Poste.",
    "theme": "territoires",
    "question": "Quel niveau (commune, intercommunalité, département, région, État) est compétent, et lequel finance ?",
-   "score": 7.15
+   "score": 7.02
   }
  ],
  "dossier": {
@@ -186,20 +187,17 @@
  },
  "truc": {
   "type": "fait",
-  "titre": "1515 : le pape Léon X cède Parme et Plaisance à la France lors de l'entrevue de Bologne.",
-  "extrait": "Le pape, aussi appelé le souverain pontife ou encore le Saint-Père, est l'évêque du diocèse de Rome, le chef de l'Église catholique et le chef d'État monarchique du Vatican. Le pape actuel est Léon XIV.",
-  "lien": "https://fr.wikipedia.org/wiki/Pape",
+  "titre": "1804 : l'Espagne déclare la guerre au Royaume-Uni lors des guerres napoléoniennes.",
+  "extrait": "Les réformes bourboniennes sont en Espagne le processus de réforme de l’État et l’ensemble des mesures législatives que cette réforme permit aux Bourbons d’Espagne de prendre dans les domaines politique, économique, militaire, social et culturel tout au long…",
+  "lien": "https://fr.wikipedia.org/wiki/R%C3%A9formes_bourboniennes",
   "source": "Wikipédia",
   "licence": "CC BY-SA 4.0"
  },
  "sources": {
-  "ok": 32,
+  "ok": 35,
   "total": 36,
   "echecs": [
-   "actu-juridique",
-   "ccomptes-actualites",
-   "ccomptes-publications",
-   "france-strategie"
+   "actu-juridique"
   ]
  },
  "licences": "Titres, liens et chapôs : sources citées, usage de signalement. Truc du jour : Wikipédia, CC BY-SA 4.0."
